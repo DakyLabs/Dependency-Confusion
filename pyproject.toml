@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "demo-ataque-cadena-suministro"
+version = "0.1.0"
+authors = [
+  { name="Daky", email="your-email@example.com" },
+]
+description = "Laboratorio de ataque a la cadena de suministro (Dependency Confusion)"
+readme = "README.md"
+requires-python = ">=3.7"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "instld",
+    "colorama",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/your-username/lab-ataque-cadena-suministro"
